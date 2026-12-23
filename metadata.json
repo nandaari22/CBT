@@ -1,0 +1,6 @@
+{
+  "name": "GarudaCBT — Sistem Ujian & E-Learning Sekolah",
+  "description": "Sistem Computer-Based Test (CBT), E-Learning, Penilaian Rapor, dan Manajemen Akademik Sekolah Terpadu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
